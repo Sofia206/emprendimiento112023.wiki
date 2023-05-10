@@ -1,4 +1,4 @@
-#####  Welcome to the Art-Cake wiki!
+##  Welcome to the Art-Cake 
 Por:
 # Karen Dayana Ochoa Rodriguez: coordinadora,Jefe de plataforma
 # Isabel Sofia Ramos Vera: Programadora
